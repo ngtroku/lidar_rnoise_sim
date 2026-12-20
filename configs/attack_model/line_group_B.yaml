@@ -1,0 +1,20 @@
+# Model definition (measured) and default attack conditions
+name: line group B
+pattern:
+  P_m: 3.26            # spacing of the lines in distance
+  a_m_per_ms: 22.6     # drift of the lines in time
+  b0_m: 0.0            # offset at t = 0 (not identified; any value in [0, P))
+sensors:
+  VLP-16:
+    r_hi_m: 121.75           # upper distance of noise points (measured)
+    success_rate: 0.781      # R, mean rewrite rate over the attack range
+    pulse_range_m: 150.0     # ASSUMPTION: distance span in which a rewritten ray lands before gating
+  VLP-32C:
+    r_hi_m: 218.0
+    success_rate: 0.722
+    pulse_range_m: 218.0     # ASSUMPTION
+defaults:
+  theta_c_deg: 180.0         # attack direction
+  Theta_a_deg: {VLP-16: 85.8, VLP-32C: 76.0}
+  frame_start: null          # null = from the first frame
+  frame_end: null            # null = to the last frame

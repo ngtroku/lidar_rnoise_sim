@@ -1,0 +1,17 @@
+name: VLP-32C
+product_id: 0x28
+# TO CHECK: both tables below were typed from memory and have NOT been
+# compared with the VLP-32C manual. Replace them before using real data.
+elevation_deg: [-25.0, -1.0, -1.667, -15.639, -11.31, 0.0, -0.667, -8.843,
+                -7.254, 0.333, -0.333, -6.148, -5.333, 1.333, 0.667, -4.0,
+                -4.667, 1.667, 1.0, -3.667, -3.333, 3.333, 2.333, -2.667,
+                -3.0, 7.0, 4.667, -2.333, -2.0, 15.0, 10.333, -1.333]
+azimuth_offset_deg: [1.4, -4.2, 1.4, -1.4, 1.4, -1.4, 4.2, -1.4,
+                     1.4, -4.2, 1.4, -1.4, 4.2, -1.4, 4.2, -1.4,
+                     1.4, -4.2, 1.4, -4.2, 4.2, -1.4, 1.4, -1.4,
+                     1.4, -1.4, 1.4, -4.2, 4.2, -1.4, 1.4, -1.4]
+azimuth_resolution_deg: 0.2
+frame_period_s: 0.1
+min_range_m: 1.0                # TO CHECK
+range_sigma_m: 0.03             # TO CHECK
+distance_unit_m: 0.004

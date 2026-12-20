@@ -1,0 +1,9 @@
+name: VLP-16
+product_id: 0x22
+elevation_deg: [-15, 1, -13, 3, -11, 5, -9, 7, -7, 9, -5, 11, -3, 13, -1, 15]   # by laser id
+azimuth_offset_deg: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+azimuth_resolution_deg: 0.2     # at 10 Hz -> W = 1800
+frame_period_s: 0.1
+min_range_m: 1.0                # TO CHECK: lower bound used for rewritten rays
+range_sigma_m: 0.03             # TO CHECK: from the catalogue accuracy
+distance_unit_m: 0.002          # packet distance resolution

@@ -1,0 +1,11 @@
+# Application settings
+seed: 0                         # fixed unless edited here
+rosbag_topic: /velodyne_points  # sensor_msgs/PointCloud2
+playback_fps: 10
+view:
+  mode: bev                     # bev | 3d
+  bev_axes: x-y                 # x-y | x-z | y-z
+  decimation_3d: 1              # draw every n-th point in 3D
+  background: [0, 0, 0]
+  label_color: [255, 0, 0]      # simulated (noise) points
+  point_size: 2
