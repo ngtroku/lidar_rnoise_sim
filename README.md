@@ -61,3 +61,16 @@ To check before use:
 - `configs/sensors/vlp32.yaml`: the elevation and azimuth-offset tables were typed from memory;
 - `min_range_m` and `range_sigma_m` in both sensor files;
 - `pulse_range_m` in the presets and the rule that picks the line of a rewritten ray (see docs/design.md, section 11).
+
+## Citation
+```
+@misc{nagata2026opensourcesimulatorrandomnoise,
+      title={An Open-Source Simulator of Random Noise Attacks on Velodyne VLP-16 and VLP-32C LiDARs}, 
+      author={Rokuto Nagata},
+      year={2026},
+      eprint={2612.33147},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2612.33147}, 
+}
+```
